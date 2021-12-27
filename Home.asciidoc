@@ -2,10 +2,10 @@
 Backend gerenciador financeiro
 
 **# Apresentação:**
-. Esse projeto é um gerenciador financeiro com o intuito de gerenciar as finanças pessoais. O mesmo roda em conjunto com os demais projetos abaixo:
-. onfinance-front-end -> Consome o projeto onfinance-back-end.
-. email-service -> Utilizado pelo projeto onfinance-back-end para envio de e-mails, redefinição de senha, etc.
-. gerenciador-arquivos -> Utilizado pelo projeto onfinance-back-end para armazenar os arquivos de lançamentos, pagamentos, etc.
+1- Esse projeto é um gerenciador financeiro com o intuito de gerenciar as finanças pessoais. O mesmo roda em conjunto com os demais projetos abaixo:
+2- onfinance-front-end -> Consome o projeto onfinance-back-end.
+3- email-service -> Utilizado pelo projeto onfinance-back-end para envio de e-mails, redefinição de senha, etc.
+4- gerenciador-arquivos -> Utilizado pelo projeto onfinance-back-end para armazenar os arquivos de lançamentos, pagamentos, etc.
 
 **# Funcionalidades:**
 1- Lançamentos a pagar e receber fixos, à vista e parcelados;
